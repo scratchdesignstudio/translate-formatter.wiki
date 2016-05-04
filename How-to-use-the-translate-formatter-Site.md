@@ -21,7 +21,7 @@ Now continue by translating the rest of the lines below:
 
 ## The Result
 
-Once you are done translating all of the lines, scroll to the bottom of the screen and copy the text area:
+Once you are done translating all of the lines, scroll to the bottom of the page and copy the text area:
 ![Copy-Result](http://i.cubeupload.com/eJ2Qlw.png)
 
 ### If you do not have a Github account:
